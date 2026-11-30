@@ -61,9 +61,9 @@
   },
   "next": {
     "subject": "leadership",
-    "lesson_number": 7,
-    "title_format": "OSLTC.007: {topic}",
-    "resolution_note": "Verify actual live WordPress numbering before publication."
+    "lesson_number": 9,
+    "title_format": "OSLTC.009: {topic}",
+    "resolution_note": "OSLTC.007 and .008 already published; OSLTC.009 WordPress draft 38034; do not advance until release gate is satisfied."
   },
   "next_after_current": "network_technician",
   "track_state": {
@@ -296,10 +296,10 @@
     },
     "leadership": {
       "acronym": "OSLTC",
-      "next_lesson_number": 7,
-      "last_published_lesson_number": 6,
-      "last_wordpress_post_id": 31833,
-      "last_published_title": "OSLTC.006: Leading Technical Incidents — Roles, Escalation, Communication, and Recovery",
+      "next_lesson_number": 9,
+      "last_published_lesson_number": 8,
+      "last_wordpress_post_id": 34379,
+      "last_published_title": "OSLTC.008: Setting Reliability Goals With SLOs and Error Budgets",
       "verification_status": "published and archived across 3 repositories; video playback and live viewport inspection unverified"
     },
     "network_technician": {

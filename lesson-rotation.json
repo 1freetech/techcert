@@ -371,7 +371,7 @@
     },
     "chef": {
       "acronym": "OSChefInfra",
-      "next_lesson_number": 5,
+      "next_lesson_number": 6,
       "previous_published_ids": [
         22043,
         22066,
@@ -379,10 +379,10 @@
       ],
       "track_identity_conflict": "Published OSChef.001-003 cover esoteric Chef language, but registry new_tracks.chef name and lesson_stack are Chef Infra automation. Never silently publish the different Chef Infra course under OSChef.004.",
       "status": "active_distinct_chef_infra_track",
-      "last_published_lesson_number": 4,
-      "last_wordpress_post_id": 37770,
-      "last_published_title": "OSChefInfra.004: Test Kitchen and InSpec — Cookbook Integration Testing and State Verification",
-      "verification_status": "Published; Ruby syntax checks, two rendered video embeds, grammatical colon introductions, no boxed markup, local branded 1200x630 cover and archive readback verified; runtime, actual playback and device visuals unverified",
+      "last_published_lesson_number": 5,
+      "last_wordpress_post_id": 38023,
+      "last_published_title": "OSChefInfra.005: Chef Policyfiles — Dependency Locking, Revisions and Staged Deployment",
+      "verification_status": "Published; three Ruby syntax checks passed, two rendered iframe references, four internal links, original branded 1200x630 local source visually inspected and attached, exact source archived in three repos; Chef runtime, video playback and independent public visuals unverified.",
       "legacy_acronym_collision": "Historical OSChef.001–003 are unrelated Chef language lessons; maintain OSChefInfra.NNN for automation"
     },
     "shakespeare": {

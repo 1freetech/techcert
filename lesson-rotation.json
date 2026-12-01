@@ -354,11 +354,11 @@
     },
     "csharp": {
       "acronym": "OSC#",
-      "next_lesson_number": 8,
-      "last_published_lesson_number": 7,
-      "last_wordpress_post_id": 37690,
-      "last_published_title": "OSC#.007: C# Classes and Objects — Constructors, Properties and Encapsulation",
-      "verification_status": "WordPress publication confirmed; separate QA not reverified",
+      "next_lesson_number": 9,
+      "last_published_lesson_number": 8,
+      "last_wordpress_post_id": 38145,
+      "last_published_title": "OSC#.008: C# Inheritance — Base Classes, Virtual Methods and Runtime Polymorphism",
+      "verification_status": "Published at explicit user request; WordPress published-state readback and identical Gutenberg archive verified in three repositories. Cover 1376x768, original watermark absent, intended style compliance unverified; actual playback, C# execution, and independent public rendering unverified. Do not represent full QA as complete.",
       "source_resolution": "WordPress live check discovered OSC#.001 post 22626, OSC#.002 post 25110 and OSC#.003 post 25143. Did not publish duplicate OSC#.001; continued to OSC#.004."
     },
     "css": {
@@ -431,16 +431,16 @@
     }
   },
   "last_published": {
-    "subject": "zig",
-    "lesson_number": 5,
-    "track_id": "OSZig.005",
-    "title": "OSZig.005: Zig Arrays and Slices — Fixed-Length Storage, Mutable Views and Bounds Safety",
-    "wordpress_post_id": 38003,
-    "live_url": "https://bitcoinversus.tech/2026/11/30/oszig-005-zig-arrays-slices-mutable-views-bounds-safety/",
-    "featured_media_id": 38009,
+    "subject": "csharp",
+    "lesson_number": 8,
+    "track_id": "OSC#.008",
+    "title": "OSC#.008: C# Inheritance — Base Classes, Virtual Methods and Runtime Polymorphism",
+    "wordpress_post_id": 38145,
+    "live_url": "https://bitcoinversus.tech/2026/11/30/oscsharp-008-csharp-inheritance-virtual-methods-runtime-polymorphism/",
+    "featured_media_id": 38137,
     "publication_status": "publish",
-    "archive_path": "archive/2026/11/38003-oszig-005-arrays-slices.gutenberg.html",
-    "verification_status": "Published and signed-out HTTP 200; two rendered iframe references, four internal links, four unexecuted Zig tests and exact source readback across three repositories; 1200x630 technical fallback cover with recreated watermark, not approved art style or exact original mark; actual playback and public pixel inspection unverified."
+    "archive_path": "archive/2026/11/38145-oscsharp-008-inheritance-polymorphism.gutenberg.html",
+    "verification_status": "Published at explicit user request; WordPress published-state readback and identical Gutenberg archive verified in three repositories. Cover 1376x768, original watermark absent, intended style compliance unverified; actual playback, C# execution, and independent public rendering unverified. Do not represent full QA as complete."
   },
   "pending_publication_qa": [
     {
@@ -878,6 +878,18 @@
       "featured_cover_verified": true,
       "archive_source_verified": true,
       "note": "WordPress public HTTP 200, two source-identified video iframes, 1200×630 cover, SEO title/description and alt verified. GCC C11 program with sanitizers succeeded, exact saved source and QA verified in 3 repos."
+    },
+    {
+      "subject": "csharp",
+      "lesson_number": 8,
+      "track_id": "OSC#.008",
+      "title": "OSC#.008: C# Inheritance — Base Classes, Virtual Methods and Runtime Polymorphism",
+      "wordpress_post_id": 38145,
+      "live_url": "https://bitcoinversus.tech/2026/11/30/oscsharp-008-csharp-inheritance-virtual-methods-runtime-polymorphism/",
+      "featured_media_id": 38137,
+      "publication_status": "publish",
+      "archive_path": "archive/2026/11/38145-oscsharp-008-inheritance-polymorphism.gutenberg.html",
+      "verification_status": "Published at explicit user request; WordPress published-state readback and identical Gutenberg archive verified in three repositories. Cover 1376x768, original watermark absent, intended style compliance unverified; actual playback, C# execution, and independent public rendering unverified. Do not represent full QA as complete."
     }
   ],
   "featured_image_rotation": {
@@ -1406,7 +1418,7 @@
       "resolution_note": "After OSChefInfra.003 WordPress #33575 published 2026-11-19, proceed to Shakespeare Programming Language OSShakespeare.004; last OSShakespeare.003 #31676 published; no .004 published/draft/future/pending/private WordPress match on 2026-11-19. Recheck before creating."
     }
   },
-  "rotation_reconciliation_note": "2026-11-30: Live WordPress confirms OSEmojicode.005 and OSZig.004 already published before OSZig.005. Advanced to leadership after verified publication of OSZig.005; preserve outstanding QA limitations.",
+  "rotation_reconciliation_note": "2026-11-30: C# 008 published after CSS 006 in reverse order at explicit user instruction. Next reverse candidate PowerShell 009; retain existing completion pointers until open release gates and conflicting older registry checkpoints are reconciled.",
   "editorial_introduction_policy": {
     "effective_date": "2026-11-29",
     "enforced": true,

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-06",
+  "workflow": "Content Engineer v14.1 FULL",
+  "posts": [
+    {
+      "id": 42097,
+      "title": "Zig’s Development Build Now Rejects Conflicting Dependency Versions",
+      "status": "draft",
+      "cover": 42101,
+      "archive": "editorial/drafts/2026-12-06-42097-alternative-qa.gutenberg.html",
+      "copies": [
+        {
+          "repo": "1freetech/Bitcoinversus.tech",
+          "sha": "30363382872493baa1c093ee8667763322f88a6f",
+          "exact": true
+        },
+        {
+          "repo": "1freetech/TechCert",
+          "sha": "30363382872493baa1c093ee8667763322f88a6f",
+          "exact": true
+        },
+        {
+          "repo": "1freetech/opencert.tech",
+          "sha": "30363382872493baa1c093ee8667763322f88a6f",
+          "exact": true
+        }
+      ],
+      "iframe": true,
+      "reddit": true
+    },
+    {
+      "id": 42112,
+      "title": "CODESYS Discloses Critical Runtime Flaw, With 13 Products Awaiting a December Update",
+      "status": "draft",
+      "cover": 42129,
+      "archive": "editorial/drafts/2026-12-06-42112-alternative-qa.gutenberg.html",
+      "copies": [
+        {
+          "repo": "1freetech/Bitcoinversus.tech",
+          "sha": "0772f94a043abb5d756558d765e379065e6d082d",
+          "exact": true
+        },
+        {
+          "repo": "1freetech/TechCert",
+          "sha": "0772f94a043abb5d756558d765e379065e6d082d",
+          "exact": true
+        },
+        {
+          "repo": "1freetech/opencert.tech",
+          "sha": "0772f94a043abb5d756558d765e379065e6d082d",
+          "exact": true
+        }
+      ],
+      "iframe": true,
+      "reddit": true
+    }
+  ],
+  "checks": {
+    "primary_sources": [
+      "https://ziglang.org/devlog/2026/",
+      "https://certvde.com/en/advisories/VDE-2026-169/"
+    ],
+    "internal_links": "8/8 HTTP 200 independently via signed-out server check",
+    "deduplication": "Four targeted published WordPress searches found no dedicated duplicate; not full historical exhaustive.",
+    "smartchart": "Prior complete 100-format screening retained; not repeated.",
+    "documentary_photo": "Wikimedia file/license directly verified. Container DNS unavailable; alternative WordPress CDN import ID 42143 returned 1200×605 JPEG 85,353 bytes rather than requested WebP. Caption corrected. Original source-hosted image retained; no noncompliant new image inserted.",
+    "draft_previews": "Both signed-out server previews HTTP 404, so earlier ready screenshot links cannot establish article rendering.",
+    "media": "Direct hosted cover/SmartChart URLs and YouTube watch URLs inaccessible via web; actual playback, social interaction and cover pixels not verified."
+  },
+  "publication": "blocked; no explicit exception authorized",
+  "cursors_advanced": false
+}

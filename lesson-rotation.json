@@ -155,52 +155,53 @@
     },
     "c": {
       "acronym": "OSC",
-      "next_lesson_number": 15,
-      "last_published_lesson_number": 14,
-      "last_wordpress_post_id": 46838,
+      "next_lesson_number": 16,
+      "last_published_lesson_number": 15,
+      "last_wordpress_post_id": 50461,
       "source_resolution": "WordPress published OSC.004 October 14, 2026; stale 004 next pointer corrected November 1.",
-      "last_published_title": "OSC.014: C bsearch — Sorted Arrays, Comparator Contracts and Missing Keys",
-      "verification_status": "Reconciled from WordPress and matching three-repository prior publication archive editorial/archives/2026/12/2026-12-11-46838-49104-published-lessons-v14.9.json",
-      "last_published_url": "https://bitcoinversus.tech/2026/12/11/osc-014-bsearch-sorted-arrays-comparator-missing-keys/"
+      "last_published_title": "OSC.015: C memmove — Overlapping Buffers and Byte-Range Boundaries",
+      "verification_status": "Signed-out public HTTP 200 and responsive geometry verified; authentic-video source correction archived in editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json; actual YouTube playback and post-correction browser recheck outstanding.",
+      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osc-015-memmove-overlapping-buffers-byte-range-boundaries/"
     },
     "rust": {
       "acronym": "OSRust",
-      "next_lesson_number": 18,
-      "last_published_lesson_number": 17,
-      "last_wordpress_post_id": 50067,
+      "next_lesson_number": 19,
+      "last_published_lesson_number": 18,
+      "last_wordpress_post_id": 50463,
       "source_resolution": "Live WordPress checked 2026-11-01: OSRust.005 already published twice October 14, posts 25228 and 25249. Do not reuse ID .005. Next is OSRust.006; prior duplicate remains for deliberate separate editorial reconciliation.",
-      "last_published_title": "OSRust.017: Iterator scan — Stateful Transformations and Running Totals",
-      "verification_status": "Published; signed-out HTTP 200 and canonical URL verified; final source archive editorial/archives/2026/12/2026-12-12-46832-50067-seven-published-lessons-v14.9.json; functional QA exceptions retained.",
-      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osrust-017-iterator-scan-stateful-transformations/"
+      "last_published_title": "OSRust.018: Iterator map_while — Prefix Parsing and Fused Termination",
+      "verification_status": "Signed-out public HTTP 200 and responsive geometry verified; authentic-video source correction archived in editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json; actual YouTube playback and post-correction browser recheck outstanding.",
+      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osrust-018-map-while-prefix-parsing-fused-termination/"
     },
     "go": {
       "acronym": "OSGo",
-      "next_lesson_number": 16,
-      "last_published_lesson_number": 15,
-      "last_wordpress_post_id": 50062,
+      "next_lesson_number": 17,
+      "last_published_lesson_number": 16,
+      "last_wordpress_post_id": 50465,
       "source_resolution": "OSGo.005 published post 31024; OSGo.006 published post 33375 after OSRust.008",
-      "last_published_title": "OSGo.015: context.WithoutCancel — Detached Values and Bounded Cleanup",
-      "verification_status": "Published; signed-out HTTP 200 and canonical URL verified; final source archive editorial/archives/2026/12/2026-12-12-46832-50067-seven-published-lessons-v14.9.json; functional QA exceptions retained.",
-      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osgo-015-context-withoutcancel-detached-values-bounded-cleanup/"
+      "last_published_title": "OSGo.016: context.WithCancelCause — Cancellation Reasons and First-Cause Semantics",
+      "verification_status": "Signed-out public HTTP 200 and responsive geometry verified; authentic-video source correction archived in editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json; actual YouTube playback and post-correction browser recheck outstanding.",
+      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osgo-016-context-withcancelcause-cancellation-first-cause/"
     },
     "java": {
       "acronym": "OSJava",
-      "next_lesson_number": 20,
-      "last_published_lesson_number": 19,
-      "last_wordpress_post_id": 50060,
+      "next_lesson_number": 21,
+      "last_published_lesson_number": 20,
+      "last_wordpress_post_id": 50466,
       "source_resolution": "OSJava.006 arrays WordPress 31058 was predecessor. OSJava.007 verified unique and published WordPress 33388. Next Java track number .008.",
-      "last_published_title": "OSJava.019: CompletableFuture allOf — Completion Barriers and Explicit Result Collection",
-      "verification_status": "Published; signed-out HTTP 200 and canonical URL verified; final source archive editorial/archives/2026/12/2026-12-12-46832-50067-seven-published-lessons-v14.9.json; functional QA exceptions retained.",
-      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osjava-019-completablefuture-allof-completion-barriers/"
+      "last_published_title": "OSJava.020: CompletableFuture handle — Transforming Success and Failure Outcomes",
+      "verification_status": "Signed-out public HTTP 200 and responsive geometry verified; authentic-video source correction archived in editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json; actual YouTube playback and post-correction browser recheck outstanding.",
+      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osjava-020-completablefuture-handle-success-failure-outcomes/"
     },
     "javascript": {
       "acronym": "OSJavaScript",
-      "next_lesson_number": 10,
-      "last_published_lesson_number": 9,
-      "last_wordpress_post_id": 40882,
+      "next_lesson_number": 16,
+      "last_published_lesson_number": 15,
+      "last_wordpress_post_id": 50467,
       "source_resolution": "OSJavaScript.004 operators and coercion published November 1, Node syntax/output verified; next JavaScript lesson OSJavaScript.005; overall next subject HTML.",
-      "last_published_title": "OSJavaScript.009: JavaScript Promises — Async/Await, Rejection and Concurrent Results",
-      "verification_status": "WordPress edit/view publish and matching archives; 1200x630 branded oil painting cover; exact approved watermark asset not applied; Node syntax and four assertions passed; interactive rendering and prior multimedia review open."
+      "last_published_title": "OSJavaScript.015: Promise.any — First Fulfillment and AggregateError",
+      "verification_status": "Signed-out public HTTP 200 and responsive geometry verified; authentic-video source correction archived in editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json; actual YouTube playback and post-correction browser recheck outstanding.",
+      "last_published_url": "https://bitcoinversus.tech/2026/12/12/osjavascript-015-promise-any-first-fulfillment-aggregateerror/"
     },
     "html": {
       "acronym": "OSHTML",
@@ -4022,6 +4023,23 @@
       "prior_firmware_engineer_reconciliation": 48873,
       "reverse": "preserved",
       "exceptions": "Actual video/social playback and screenshot pixel review open; publication approved by user."
+    },
+    {
+      "date": "2026-12-12",
+      "verified_post_ids": [
+        50461,
+        50463,
+        50465,
+        50466,
+        50467
+      ],
+      "archive": "editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json",
+      "next": {
+        "subject": "html",
+        "lesson_number": 13,
+        "title_format": "OSHTML.013: {topic}"
+      },
+      "notes": "Parallel seven-lesson run already published OSHTML.012 #50468 and OSPHP.016 #50469; do not duplicate. These two outside this five-post QA scope, pending separate verification/reconciliation. Reverse preserved."
     }
   ],
   "directional_cursors": {
@@ -4057,24 +4075,22 @@
     "forward": {
       "direction": "forward",
       "last_completed": {
-        "subject": "information_technology",
-        "track_id": "OSITC",
-        "lesson_number": 23,
-        "featured_media_id": 50147,
-        "title": "OSITC.023: Windows Reliability Monitor — Correlating Application Failures With Change History",
-        "wordpress_post_id": 50119,
-        "live_url": "https://bitcoinversus.tech/2026/12/12/ositc-023-windows-reliability-monitor-application-failures-change-history/",
+        "subject": "javascript",
+        "track_id": "OSJavaScript.015",
+        "lesson_number": 15,
+        "wordpress_post_id": 50467,
+        "live_url": "https://bitcoinversus.tech/2026/12/12/osjavascript-015-promise-any-first-fulfillment-aggregateerror/",
         "publication_status": "publish",
-        "archive_path": "editorial/archives/2026/12/2026-12-12-50112-50119-published-lessons-v14.9.json",
-        "archive_blob_sha": "a7082c0524379ebbc1dde0483c3ac7a3603d9eaf",
-        "verification_status": "Independent public and responsive geometry verification; hosted native clip fully decoded."
+        "archive_path": "editorial/archives/2026/12/2026-12-12-50461-50467-authentic-video-corrected-v15.json",
+        "archive_blob_sha": "db49f9b648adaf4e25d6a2f39ac598f35d05a6f9",
+        "verification_status": "Public HTTP 200, exact archives; QA exceptions retained."
       },
       "next": {
-        "subject": "c",
-        "lesson_number": 15,
-        "title_format": "OSC.015: {topic}"
+        "subject": "html",
+        "lesson_number": 13,
+        "title_format": "OSHTML.013: {topic}"
       },
-      "next_after_current": "rust"
+      "next_after_current": "php"
     }
   },
   "lesson_batch_2026_12_12_47514_49825": {

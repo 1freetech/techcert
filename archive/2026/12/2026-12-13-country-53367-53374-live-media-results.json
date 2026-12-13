@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-13",
+  "run": 49150010109,
+  "job": 151194509355,
+  "results": [
+    {
+      "kind": "IMAGE",
+      "file": "zambia-university-solar-context-53367-cover-recovered.webp",
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "8b537ae2122b1f7b59e86482fa53abea6e0f6ee8f30bdfdc61995ad325bbb2fa",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "namibia-oryx-fibre-53369-cover-recovered.webp",
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "08eb10812820008cdf6a49f4897e5a2ea9d80559bcd2028898078bb3aa6e896c",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "chad-computer-lab-53371-cover-recovered.webp",
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "3e0b2673705b4360b6a5b914208732ce39b4ce806191b3c7c2a6d7c7b07bcaba",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "country-53372-replacement-cover.webp",
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "1e5790395b09e2f91561db6a41e60518ccc09734fb2966c90b7776a016ebb040",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "country-53374-replacement-cover.webp",
+      "size": [
+        1200,
+        630
+      ],
+      "sha256": "27994ff0a38a2f347552c1b038e41073e99a2e07127cdde6898dee2df1110e03",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "namibia-fiber-conduit-context-53369-body-recovered.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "sha256": "50a13241db666e2c8a23ba54e978931ebe0a48c9db11aafe3ab50b11859e0470",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "qatar-data-center-cold-aisle-context-53372-body-recovered.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "sha256": "042ee2da63771c782b8556ff1dfe04e455b505bd54003c5ce4fce1b031699d73",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "IMAGE",
+      "file": "kazakhstan-cooling-tower-context-53374-body-recovered.webp",
+      "size": [
+        1200,
+        800
+      ],
+      "sha256": "9740035fd7624aa0b48803ebc2a91357b62e3b0f4ae037ca314146892f6b41b5",
+      "canonical_crop_mean_absolute_error": 0,
+      "exact_canonical_crop": true,
+      "scope": "canonical crop comparison only; not proof of no other watermark"
+    },
+    {
+      "kind": "PUBLIC",
+      "id": 53367,
+      "canonical": "https://bitcoinversus.tech/2026/12/13/zambia-kafue-solar-56-mwp-construction-financial-close-december-2026/",
+      "fallback": 1,
+      "italic": true,
+      "iframe_reference": true,
+      "scope": "signed-out HTML"
+    },
+    {
+      "kind": "PUBLIC",
+      "id": 53369,
+      "canonical": "https://bitcoinversus.tech/2026/12/13/namibia-oryx-fibre-swakopmund-windhoek-railway-backbone-december-2026/",
+      "fallback": 1,
+      "italic": true,
+      "iframe_reference": true,
+      "scope": "signed-out HTML"
+    },
+    {
+      "kind": "PUBLIC",
+      "id": 53371,
+      "canonical": "https://bitcoinversus.tech/2026/12/13/chad-95-technology-specialists-government-digital-administration-december-2026/",
+      "fallback": 1,
+      "italic": true,
+      "iframe_reference": true,
+      "scope": "signed-out HTML"
+    },
+    {
+      "kind": "PUBLIC",
+      "id": 53372,
+      "canonical": "https://bitcoinversus.tech/2026/12/13/qatar-kahramaa-data-center-hardware-support-renewal-tender-december-2026/",
+      "fallback": 1,
+      "italic": true,
+      "iframe_reference": true,
+      "scope": "signed-out HTML"
+    },
+    {
+      "kind": "PUBLIC",
+      "id": 53374,
+      "canonical": "https://bitcoinversus.tech/2026/12/13/kazakhstan-germany-data-center-energy-efficiency-pue-water-december-2026/",
+      "fallback": 1,
+      "italic": true,
+      "iframe_reference": true,
+      "scope": "signed-out HTML"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53367,
+      "width": 390,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [],
+      "final": [],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53367,
+      "width": 1440,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [],
+      "final": [],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53369,
+      "width": 390,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53369,
+      "width": 1440,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53371,
+      "width": 390,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53371,
+      "width": 1440,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53372,
+      "width": 390,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53372,
+      "width": 1440,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53374,
+      "width": 390,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    },
+    {
+      "kind": "LIVE",
+      "id": 53374,
+      "width": 1440,
+      "http": 200,
+      "iframe_count": 1,
+      "initial": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "final": [
+        {
+          "t": 0,
+          "paused": true,
+          "ready": 0,
+          "muted": false
+        }
+      ],
+      "advancing": false,
+      "overflow": false,
+      "fallback": 1,
+      "scope": "live browser; no language certification"
+    }
+  ],
+  "summary": {
+    "images": 8,
+    "exactCanonicalCrops": 8,
+    "publicFallbacks": 5,
+    "liveHTTP200": 10,
+    "noOverflow": 10,
+    "actualAdvancement": 0,
+    "videoTests": 10
+  },
+  "limitations": [
+    "No second watermark excluded by crop test",
+    "No English audio certification",
+    "Player nonadvancement in tested runner is not proof of universal reader failure"
+  ],
+  "alternativePreflightCommit": "1d97d867cca3c372e3d0bd5f09347991fee6dbec",
+  "publicationEditsThisTurn": 0
+}
